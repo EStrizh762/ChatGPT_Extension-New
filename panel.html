@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browser AI Agent</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">AI</div>
+    <div>
+      <h1>Browser AI Agent</h1>
+      <p>Твой интеллектуальный помощник</p>
+    </div>
+    <span class="status" id="status">Готов</span>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>Чем займёмся?</h2>
+      <p>Я помогу работать с сайтами, страницами и документами.</p>
+    </section>
+
+    <section class="page-info">
+      <div class="section-title">Текущая страница</div>
+      <div id="pageTitle">Ожидание подключения...</div>
+      <button id="readPage">Прочитать страницу</button>
+    </section>
+
+    <section class="chat">
+      <div class="section-title">Задание агенту</div>
+      <div id="messages" class="messages">
+        <div class="message assistant">
+          Привет! Я готов помогать тебе работать в браузере.
+        </div>
+      </div>
+      <textarea id="task" placeholder="Напиши, что нужно сделать..."></textarea>
+      <button id="sendTask">Отправить задание</button>
+    </section>
+  </main>
+
+  <script src="panel.js"></script>
+</body>
+</html>

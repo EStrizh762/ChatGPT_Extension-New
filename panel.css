@@ -1,0 +1,269 @@
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ececec;
+  background: #212121;
+  color-scheme: dark;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background: #212121;
+  color: #ececec;
+  font-size: 14px;
+}
+
+/* Верхняя панель */
+
+.header {
+  flex: 0 0 58px;
+  height: 58px;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  background: #212121;
+  border-bottom: 1px solid #383838;
+  position: relative;
+  z-index: 2;
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #343541;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.header h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.header p {
+  display: none;
+}
+
+.status {
+  margin-left: auto;
+  color: #a0a0a0;
+  font-size: 11px;
+}
+
+/* Основная область */
+
+main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 18px 15px 14px;
+  overflow: hidden;
+}
+
+/* Приветствие */
+
+.welcome {
+  flex-shrink: 0;
+  margin: 12px 0 22px;
+}
+
+.welcome h2 {
+  margin: 0 0 9px;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.welcome p {
+  margin: 0;
+  color: #a0a0a0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Информация о странице */
+
+.page-info {
+  flex-shrink: 0;
+  padding: 12px 0 17px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #383838;
+}
+
+.section-title {
+  margin-bottom: 10px;
+  color: #a0a0a0;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+#pageTitle {
+  margin-bottom: 11px;
+  color: #d1d1d1;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+
+/* Кнопки */
+
+button {
+  border: 1px solid #505050;
+  background: #303030;
+  color: #eeeeee;
+  padding: 9px 13px;
+  border-radius: 9px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+button:hover {
+  background: #414141;
+  border-color: #666666;
+}
+
+button:active {
+  background: #505050;
+}
+
+/* Область чата */
+
+.chat {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  background: transparent;
+}
+
+.chat > .section-title {
+  flex-shrink: 0;
+  color: #a0a0a0;
+}
+
+/* История сообщений */
+
+.messages {
+  flex: 1;
+  min-height: 100px;
+  max-height: none;
+  overflow-y: auto;
+  margin: 5px 0 14px;
+  padding: 4px 2px;
+  scrollbar-width: thin;
+  scrollbar-color: #555555 transparent;
+}
+
+.message {
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  border-radius: 13px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+
+.assistant {
+  background: #2f2f2f;
+  color: #eeeeee;
+}
+
+.user {
+  background: #343541;
+  color: #ffffff;
+  margin-left: 18px;
+}
+
+/* Поле ввода */
+
+textarea {
+  display: block;
+  flex-shrink: 0;
+  width: 100%;
+  min-height: 95px;
+  max-height: 180px;
+  padding: 14px;
+  resize: vertical;
+  border: 1px solid #505050;
+  border-radius: 14px;
+  outline: none;
+  background: #303030;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.5;
+  box-shadow: none;
+}
+
+textarea::placeholder {
+  color: #999999;
+}
+
+textarea:focus {
+  border-color: #777777;
+  background: #333333;
+}
+
+/* Кнопка отправки */
+
+#sendTask {
+  flex-shrink: 0;
+  width: 100%;
+  margin-top: 9px;
+  padding: 12px;
+  background: #ffffff;
+  color: #202123;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+#sendTask:hover {
+  background: #dedede;
+}
+
+/* Полоса прокрутки */
+
+.messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.messages::-webkit-scrollbar-thumb {
+  background: #555555;
+  border-radius: 10px;
+}
+
+.messages::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#readPage {
+  border-radius: 8px;
+}
